@@ -106,6 +106,8 @@ git clone https://github.com/Metaon/kuaijiejian-daily-news.git ~/.claude/skills/
 
 本仓库采用 **[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)**（署名—非商业性使用 4.0 国际），协议全文见 [LICENSE](LICENSE)。
 
+版权所有 © 2026 Metaon。署名时请注明「AI快捷键今日内参 · Metaon」并附仓库链接 https://github.com/Metaon/kuaijiejian-daily-news ，同时说明是否作过修改。
+
 **可以**：自由复制、分发、修改、二次创作；用于个人学习、团队内部提效、教学与研究。
 
 **必须**：
