@@ -2,9 +2,11 @@
 
 > 把「AI 行业过去 24 小时」压成一份 15 条以内的可读情报：白名单信源、双源交叉、影响力评分，直接输出 Markdown。
 
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+
 一个符合 `SKILL.md` 规范的 Agent Skill，适用于 Claude Code、豆包办公（Doubao Work）等支持本地技能目录的 Agent 环境。不依赖任何私密 API，检索、打分、排版全部由宿主的搜索与写作能力完成。
 
-当前版本：**v1.0.0**
+当前版本：**v1.0.1**
 
 ## 它产出什么
 
@@ -47,7 +49,8 @@ kuaijiejian-daily-news/
 │   ├── sources-whitelist.md        # 信源白名单全表、检索式模板、各源抓取要点
 │   ├── scoring.md                  # 影响力评分细则：四维、6 档锚点、±1.0 调整项、同分排序
 │   └── output-template.md          # 成稿骨架、单条正例与反例、版面细节
-└── README.md
+├── README.md                       # 本文件
+└── LICENSE                         # CC BY-NC 4.0 许可协议全文
 ```
 
 ## 安装
@@ -96,11 +99,22 @@ git clone https://github.com/Metaon/kuaijiejian-daily-news.git ~/.claude/skills/
 
 | 版本 | 日期 | 说明 |
 |---|---|---|
+| v1.0.1 | 2026-12-25 | 补充 CC BY-NC 4.0 许可协议（LICENSE + README 许可说明） |
 | v1.0.0 | 2026-12-25 | 首个公开版本：七板块结构、白名单双源、四维影响力评分、媒体名链接信源行 |
 
 ## 许可
 
-本仓库暂未附加开源协议，默认保留所有权利。如需在商业产品中集成或有定制需求，欢迎在 Issues 中联系。
+本仓库采用 **[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)**（署名—非商业性使用 4.0 国际），协议全文见 [LICENSE](LICENSE)。
+
+**可以**：自由复制、分发、修改、二次创作；用于个人学习、团队内部提效、教学与研究。
+
+**必须**：
+- 署名——注明来源「AI快捷键今日内参 · Metaon」并附仓库链接，同时说明是否做过修改
+- 非商业性使用——不得用于主要目的为商业利益或金钱报酬的场景
+
+**不可以**：转售、内置进付费产品/付费课程、SaaS 或白标代客户交付、把本技能作为商业培训的收费交付物。
+
+CC BY-NC 4.0 不含「相同方式共享」条款，衍生作品可自选许可，但署名与非商业两条义务仍然成立。商业授权请在本仓库提 Issue。
 
 ## 关于
 
